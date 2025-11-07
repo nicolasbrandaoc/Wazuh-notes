@@ -1,0 +1,256 @@
+{
+  "main": {
+    "id": "de955545dc00c38d",
+    "type": "split",
+    "children": [
+      {
+        "id": "7571904322ac3bb6",
+        "type": "tabs",
+        "dimension": 67.53246753246754,
+        "children": [
+          {
+            "id": "a876744ddee4df6f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Agent event queue is flooded. Check the agent configuration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Agent event queue is flooded. Check the agent configuration"
+            }
+          },
+          {
+            "id": "1a3d5648c6073fb8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Desativar envio de e-mail para uma regra em específico.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Desativar envio de e-mail para uma regra em específico"
+            }
+          },
+          {
+            "id": "152a80922d5803ed",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The maximum limit of registry keys monitored has been reached. At this moment there are 100000 registry values and the limit is 100000..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The maximum limit of registry keys monitored has been reached. At this moment there are 100000 registry values and the limit is 100000."
+            }
+          },
+          {
+            "id": "494c7c19d86753ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bloqueando Ataque de brute-force no RDP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bloqueando Ataque de brute-force no RDP"
+            }
+          },
+          {
+            "id": "cc805851fdd04aec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Configurar o Wazuh no Zabbix.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Configurar o Wazuh no Zabbix"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "b36aca71c6044882",
+        "type": "tabs",
+        "dimension": 32.467532467532465,
+        "children": [
+          {
+            "id": "789cde30a5ce40b7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "80899033d02d1b83",
+    "type": "split",
+    "children": [
+      {
+        "id": "229555ef7e858d64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1a55882799fa814",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "9467a5a6b276780e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "8da806c049785b01",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8234d2fe7df9653a",
+    "type": "split",
+    "children": [
+      {
+        "id": "9c547bd8a8f615f6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7a2b0cdc3a8422df",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Configurar o Wazuh no Zabbix.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Configurar o Wazuh no Zabbix"
+            }
+          },
+          {
+            "id": "5e7187405fd288a7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Configurar o Wazuh no Zabbix.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Configurar o Wazuh no Zabbix"
+            }
+          },
+          {
+            "id": "5040e232985f2f37",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4da91687f25d1bf2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Configurar o Wazuh no Zabbix.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Configurar o Wazuh no Zabbix"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "cc805851fdd04aec",
+  "lastOpenFiles": [
+    "Bloqueando Ataque de brute-force no RDP.md",
+    "Configurar o Wazuh no Zabbix.md",
+    "The maximum limit of registry keys monitored has been reached. At this moment there are 100000 registry values and the limit is 100000..md",
+    "Desativar envio de e-mail para uma regra em específico.md",
+    "Agent event queue is flooded. Check the agent configuration.md",
+    "Bem-vindo.md"
+  ]
+}
